@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" fill="#101827" />
+  <!-- White left bracket + bottom-left diagonal -->
+  <path
+    d="M52 14H14V86H20L45 61L38 54L24 68V24H52V14Z"
+    fill="#FFFFFF"
+  />
+  <!-- White center diagonal ribbon -->
+  <path
+    d="M27 32H40L72 64H59L27 32Z"
+    fill="#FFFFFF"
+  />
+  <!-- Champagne Gold right bracket + top-right diagonal -->
+  <path
+    d="M48 76H76V29L58 47L51 40L77 14H86V86H48V76Z"
+    fill="#C6A45B"
+  />
+</svg>

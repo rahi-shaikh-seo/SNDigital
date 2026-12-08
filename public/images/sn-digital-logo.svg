@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 180" fill="none">
+  <rect width="560" height="180" fill="#101827" />
+  <!-- Recolored SN Geometric Monogram (White + Champagne Gold) -->
+  <g transform="translate(30, 22) scale(1.36)">
+    <!-- White left bracket + bottom-left upward diagonal -->
+    <path
+      d="M52 10H10V90H17L47 60L39.5 52.5L21 71V21H52V10Z"
+      fill="#FFFFFF"
+    />
+    <!-- White center down-right diagonal ribbon -->
+    <path
+      d="M25 31H39L73 65H59L25 31Z"
+      fill="#FFFFFF"
+    />
+    <!-- Champagne Gold right bracket + top-right downward diagonal -->
+    <path
+      d="M48 79H79V26L59 46L51.5 38.5L80 10H90V90H48V79Z"
+      fill="#C6A45B"
+    />
+  </g>
+
+  <!-- Vertical Gold Divider -->
+  <line x1="196" y1="34" x2="196" y2="146" stroke="#C6A45B" stroke-opacity="0.7" stroke-width="2" />
+
+  <!-- Wordmark: SN Digital -->
+  <text x="228" y="95" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" letter-spacing="0.5">
+    <tspan fill="#FFFFFF" font-weight="700">SN</tspan>
+    <tspan fill="#C6A45B" font-weight="300"> Digital</tspan>
+  </text>
+
+  <!-- Tagline: Your Growth, Our Strategy. -->
+  <text x="229" y="133" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="400" letter-spacing="0.4" fill="#F3F0E9" fill-opacity="0.88">
+    Your Growth, Our Strategy.
+  </text>
+</svg>
